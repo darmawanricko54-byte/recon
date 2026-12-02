@@ -1102,6 +1102,8 @@ customer-data-platform-admin.shopify.io
 customer-data-platform-staging-admin.shopify.io
 customer-data-platform-staging-us-central1.shopify.io
 customer-data-platform-staging-us-east1.shopify.io
+customer-data-platform-us-central1.shopify.io
+customer-data-platform-us-east1.shopify.io
 customer-identity-staging.shopify.io
 customer-identity-staging5.shopify.io
 cyber-stress-test.shopify.io
@@ -1770,6 +1772,7 @@ misp-demom.trust.shopify.io
 ml-control-plane-staging-2.shopify.io
 ml-control-plane-staging.shopify.io
 ml-control-plane.shopify.io
+ml-experiment-tracking.shopify.io
 mobile-polaris-coverage.shopify.io
 mobile-polaris-coverage5.shopify.io
 mobile-rn-coverage.shopify.io
@@ -2524,6 +2527,7 @@ theme-identifier.shopify.io
 themes.shopify.io
 themes2.shopify.io
 themes2w.shopify.io
+thestore-staging.shopify.io
 thestore.shopify.io
 timer.shopify.io
 tinker-staging.shopify.io
