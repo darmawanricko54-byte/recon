@@ -165,6 +165,7 @@ automate3.staging.trust.shopify.io
 avatar-maker.shopify.io
 avclub.shopify.io
 aws.shopify.io
+b.review.aquifer.shopify.io
 backup-c2.shopify.io
 backup-c2c.shopify.io
 banking-canary.shopify.io
@@ -1761,6 +1762,7 @@ merchant-notification-platform.shopify.io
 merchant-opportunities-gke.shopify.io
 merchant-subscriptions.shopify.io
 merchant-subscriptionsc.shopify.io
+merchant-trust-streaming.shopify.io
 mercury.shopify.io
 mercuryk.shopify.io
 merge-garden-integration-1.shopify.io
@@ -1810,6 +1812,7 @@ ml-control-plane-staging.shopify.io
 ml-control-plane.shopify.io
 ml-experiment-tracking.shopify.io
 ml-model-registry.shopify.io
+ml.shopify.io
 mobile-polaris-coverage.shopify.io
 mobile-polaris-coverage5.shopify.io
 mobile-ratings.shopify.io
@@ -2020,6 +2023,7 @@ promptfoo-suggested-repliesve.shopify.io
 proserv-portal.shopify.io
 proxy-staging.shopify.io
 proxy.shopify.io
+prozessautomatisierungsinfrastrukturverwaltungsplattform.shopify.io
 psn-hub.shopify.io
 psn.shopify.io
 psybot.security.shopify.io
@@ -2253,6 +2257,10 @@ sbominator-staging1.shopify.io
 scaling-with-apps.docs.shopify.io
 scaling.shopify.io
 scalingg.shopify.io
+schema-migrations-test-app-shard-one.shopify.io
+schema-migrations-test-app-staging-shard-one.shopify.io
+schema-migrations-test-app-staging.shopify.io
+schema-migrations-test-app.shopify.io
 schema-registry-recovery-staging.shopify.io
 schema-registry-recovery-stagingc.shopify.io
 schema-registry-recovery.shopify.io
@@ -2287,6 +2295,7 @@ security-portal-staging.shopify.io
 security-portal-stagingy.shopify.io
 security-portal.shopify.io
 security-portala.shopify.io
+security.shopify.io
 seed-mirror.gitstream.shopify.io
 self-sign-iap.shopify.io
 selogdivingq.shopify.io
@@ -2499,11 +2508,13 @@ summit.shopify.io
 sunflower-staging.shopify.io
 sunflower-stagingw.shopify.io
 sunflower.shopify.io
+supermart-staging.shopify.io
 supermart.shopify.io
 superset-staging.shopify.io
 superset-stagingg.shopify.io
 superset-worker-staging-monitor.shopify.io
 supply.museum.shopify.io
+support-absences.shopify.io
 support-assist.shopify.io
 support-dashboard.shopify.io
 support-dashboardg.shopify.io
@@ -2527,6 +2538,7 @@ supportg.shopify.io
 supportonboarding.shopify.io
 supportonboardingo.shopify.io
 supportoperations.shopify.io
+surge.shopify.io
 sys.metal.shopify.io
 sysi.metal.shopify.io
 talent-pr-review.shopify.io
