@@ -85,6 +85,7 @@ api.staging-2.gitstream.shopify.io
 api.staging-3.gitstream.shopify.io
 api.tectonix.shopify.io
 api.testing-1.gitstream.shopify.io
+api.vaultbot.shopify.io
 api.worldsupply.shopify.io
 api9.api.shopify.io
 apidocs-stagi.shopify.io
@@ -261,6 +262,8 @@ blogssuperset-worker-staging-monitork.shopify.io
 blogsu.shopify.io
 blogsuperset-worker-staging-monitor.shopify.io
 blogsuperset-worker-staging-monitorm.shopify.io
+blueprint-studio-api-staging.shopify.io
+blueprint-studio-staging.shopify.io
 bmxsp-9da-c4bc-rj.shopify.io
 bmxsp-9da-c4bc-rjs.shopify.io
 board-admin-nav-prototype.shopify.io
@@ -996,6 +999,7 @@ cdn.shopp-e.shopify.io
 cdn2.shopify.io
 cdp-staging.shopify.io
 cdp.shopify.io
+centauri-staging.shopify.io
 cert-provisioner-staging.shopify.io
 cert-provisioner-stagings.shopify.io
 cert-provisioner.shopify.io
@@ -2620,8 +2624,11 @@ token-scan-consumer.shopify.io
 token-scan-consumeri.shopify.io
 tokenizer.shopify.io
 tool-catalog-staging.it.shopify.io
+tool-catalog-staging.shopify.io
 tool-catalog-staging2.it.shopify.io
+tool-catalog-staging2.shopify.io
 tool-catalog.it.shopify.io
+tool-catalog.shopify.io
 tool-gateway-staging-2.shopify.io
 tool-gateway-staging.shopify.io
 tool-gateway-toga-runner.shopify.io
@@ -2707,6 +2714,7 @@ unicorn.shopify.io
 unicorno.shopify.io
 universal-catalog-ingestion.shopify.io
 upgrow.shopify.io
+upi-ground-truth.shopify.io
 uprise-api.shopify.io
 uprise.shopify.io
 usage-service-api.shopify.io
