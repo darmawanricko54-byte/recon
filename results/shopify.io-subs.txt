@@ -98,6 +98,7 @@ app-orderprinter-staging.shopify.io
 app-orderprinter-staging7.shopify.io
 app-qa-bot.shopify.io
 app.shopify.io
+apps.flint.shopify.io
 apps.shopify.io
 appsec-dashboard-staging.shopify.io
 appsec-dashboard-stagingg.shopify.io
@@ -938,6 +939,7 @@ burstinge.shopify.io
 buy-button-staging.shopify.io
 buy-button-staginge.shopify.io
 buyer-behavioral-session-prod-test.shopify.io
+buyer-behavioral-session-staging.shopify.io
 buyer-behavioral-session.shopify.io
 buyer-profile-domain-builder-staging.shopify.io
 buyer-profile-staging.shopify.io
@@ -999,6 +1001,8 @@ cert-provisioner-stagings.shopify.io
 cert-provisioner.shopify.io
 cert-provisioner9.shopify.io
 cf-experiment.shopify.io
+cg-inference-realtime-staging.shopify.io
+cg-inference-streaming-staging.shopify.io
 chaoscenter.shopify.io
 chargebacktool.shopify.io
 charlotte.shopify.io
@@ -1279,6 +1283,7 @@ extraneta.shopify.io
 factures.shopify.io
 factures7.shopify.io
 fast.shopify.io
+fathom.shopify.io
 fault-injector.shopify.io
 feature-store-registry-staging.shopify.io
 feature-store-registry.shopify.io
@@ -1323,6 +1328,7 @@ forgejo.shopify.io
 forums.shopify.io
 founders.shopify.io
 founderso.shopify.io
+foundry.shopify.io
 fr.shopify.io
 fresh-01.museum.shopify.io
 fresh-02.museum.shopify.io
@@ -1604,6 +1610,7 @@ knowledgebrowser.shopify.io
 knowlify.shopify.io
 knowlifyo.shopify.io
 kr.shopify.io
+kube.fleet.shopify.io
 kunden.shopify.io
 languagetool.shopify.io
 law.shopify.io
@@ -2654,6 +2661,8 @@ trust-battery-signals.shopify.io
 trust-battery-staging.shopify.io
 trust-battery-staging5.shopify.io
 trust-battery.shopify.io
+trust-command-staging.shopify.io
+trust-command.shopify.io
 trust-platform-staging.shopify.io
 trust-platform-stagingu.shopify.io
 trust-platform.shopify.io
